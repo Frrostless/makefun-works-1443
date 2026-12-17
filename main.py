@@ -4,12 +4,12 @@ Writes one short funny line, one funny line (at most 280 characters), the excuse
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 20-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 4, honest readme.
+champion last. This revision: 5, cursed state.
 """
 
 import os
 
-LINE = 'Every other README lies in paragraphs. Mine confessed in four words and saved you the archaeology.'
+LINE = 'My machine has 3 years of cached state, one cursed environment variable, and a file I deleted in March. Remove any one and we both find out what the code does.'
 
 
 def main() -> None:
