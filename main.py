@@ -1,17 +1,17 @@
 """Works on my machine: one-line AI excuse entry.
 
-Revision 1 of 5, undocumented 47. The five finalists were picked
-from a 20-candidate pool across six premise clusters; the
-champion is committed last. Writes the line to entry.txt under
-MAKEFUN_OUTPUT_DIR (default /output) and prints it.
+Revision 2 of 5, shipping instruction. The five finalists were
+picked from a 20-candidate pool across six premise clusters;
+the champion is committed last. Writes the line to entry.txt
+under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 """
 
 import os
 
 LINE = (
-    "I listed the one dependency I could prove: my machine. "
-    "The other 47 are in a folder called 'final_v2_REAL' "
-    "and even I am afraid to open it."
+    "It was not a boast, it was a shipping instruction: "
+    "the laptop is part of the product, and I priced the "
+    "box accordingly."
 )
 
 
