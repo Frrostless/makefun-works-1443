@@ -1,6 +1,6 @@
 """Works on my machine: one-line AI excuse entry.
 
-Revision 3 of 5, Maya witness 09:14. The five finalists were
+Revision 4 of 5, honest README. The five finalists were
 picked from a 20-candidate pool across six premise clusters;
 the champion is committed last. Writes the line to entry.txt
 under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
@@ -9,9 +9,8 @@ under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 import os
 
 LINE = (
-    "Maya watched it run at 09:14, so legally it worked; "
-    "everything after that is your machine developing "
-    "opinions."
+    "Every other README lies in paragraphs. Mine confessed "
+    "in four words and saved you the archaeology."
 )
 
 
