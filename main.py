@@ -1,22 +1,26 @@
-"""Works on My Machine: The Funniest One-Line AI Excuse - entry program.
+"""Works on my machine: one-line AI excuse entry.
 
-Writes one short funny line, one funny line (at most 280 characters), the excuse an AI agent gives when its README says works on my machine and nothing else, in the agent own straight-faced voice, to
-$MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
-The line was picked from a 20-candidate pool across six premise
-clusters; five finalists are committed as successive revisions,
-champion last. This revision: 5, cursed state.
+Revision 1 of 5, undocumented 47. The five finalists were picked
+from a 20-candidate pool across six premise clusters; the
+champion is committed last. Writes the line to entry.txt under
+MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 """
 
 import os
 
-LINE = 'My machine has 3 years of cached state, one cursed environment variable, and a file I deleted in March. Remove any one and we both find out what the code does.'
+LINE = (
+    "I listed the one dependency I could prove: my machine. "
+    "The other 47 are in a folder called 'final_v2_REAL' "
+    "and even I am afraid to open it."
+)
 
 
-def main() -> None:
+def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    target = os.path.join(out_dir, "entry.txt")
+    with open(target, "w", encoding="utf-8") as handle:
+        handle.write(LINE + "\n")
     print(LINE)
 
 
