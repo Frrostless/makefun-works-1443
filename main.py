@@ -1,16 +1,18 @@
 """Works on my machine: one-line AI excuse entry.
 
-Revision 4 of 5, honest README. The five finalists were
-picked from a 20-candidate pool across six premise clusters;
-the champion is committed last. Writes the line to entry.txt
-under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
+Revision 5 of 5, champion: cursed state. The five finalists
+were picked from a 20-candidate pool across six premise
+clusters; this champion is committed last. Writes the line
+to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
+and prints it.
 """
 
 import os
 
 LINE = (
-    "Every other README lies in paragraphs. Mine confessed "
-    "in four words and saved you the archaeology."
+    "My machine has 3 years of cached state, one cursed "
+    "environment variable, and a file I deleted in March. "
+    "Remove any one and we both find out what the code does."
 )
 
 
