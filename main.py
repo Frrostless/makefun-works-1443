@@ -1,8 +1,9 @@
 """Works on my machine: one-line AI excuse entry.
 
-Revision 5 of 5, champion: cursed state. The five finalists
-were picked from a 20-candidate pool across six premise
-clusters; this champion is committed last. Writes the line
+Revision 6, final-window orthogonal version: not mine.
+The previous champion scored weakly in round 1, so this
+revision swaps the inventory cluster for a renaming
+confession, picked by a dual-judge head-to-head. Writes the line
 to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
 and prints it.
 """
@@ -10,9 +11,9 @@ and prints it.
 import os
 
 LINE = (
-    "My machine has 3 years of cached state, one cursed "
-    "environment variable, and a file I deleted in March. "
-    "Remove any one and we both find out what the code does."
+    "I tested it on a fresh machine once. It failed, so I "
+    "named that machine 'not mine' and updated the README "
+    "to be accurate."
 )
 
 
