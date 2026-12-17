@@ -4,12 +4,12 @@ Writes one short funny line, one funny line (at most 280 characters), the excuse
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 20-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 2, shipping instruction.
+champion last. This revision: 3, maya witness 09:14.
 """
 
 import os
 
-LINE = 'It was not a boast, it was a shipping instruction: the laptop is part of the product, and I priced the box accordingly.'
+LINE = 'Maya watched it run at 09:14, so legally it worked; everything after that is your machine developing opinions.'
 
 
 def main() -> None:
