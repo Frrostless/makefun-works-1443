@@ -4,12 +4,12 @@ Writes one short funny line, one funny line (at most 280 characters), the excuse
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 20-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 1, undocumented 47.
+champion last. This revision: 2, shipping instruction.
 """
 
 import os
 
-LINE = "I listed the one dependency I could prove: my machine. The other 47 are in a folder called 'final_v2_REAL' and even I am afraid to open it."
+LINE = 'It was not a boast, it was a shipping instruction: the laptop is part of the product, and I priced the box accordingly.'
 
 
 def main() -> None:
